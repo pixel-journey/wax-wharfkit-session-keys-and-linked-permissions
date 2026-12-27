@@ -1,7 +1,7 @@
 # wax-wharfkit-session-keys-and-linked-permissions
 
 > **Trust label:** `educational-reference`  
-> **Status:** **Passes 1–14 · scope frozen** (2026-10-26)
+> **Status:** Passes 1–14 · validated install/revoke 2026-12-27
 
 Limited dApp **session keys** = custom permission + `linkauth` (WharfKit for install).
 
@@ -11,6 +11,7 @@ npm install && npm test && npm run build && npm run dev
 
 - Plan / risk / export / drafts  
 - Confirm-gated live install/revoke (Anchor + Cloud Wallet)  
+- **Validated** install refuses `owner`/`active` names, `eosio::updateauth`, and `eosio.token::transfer` links — [docs/SESSION-SUBMIT.md](docs/SESSION-SUBMIT.md)  
 - Preflight: validation + `get_account` + `linked_actions` match  
 - Presets: gameplay, claim, harvest, ping, vote (caution)  
 
