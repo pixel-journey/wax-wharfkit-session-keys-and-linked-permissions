@@ -1,5 +1,7 @@
 /** WharfKit SessionKit — Anchor + My Cloud Wallet only. */
 
+import type { WalletPlugin } from "@wharfkit/session";
+
 export const WAX_MAINNET_CHAIN_ID =
   "1064487b3cd1a897ce03ae5b6a865651747e2e152090f99c276d390b158d7232";
 
@@ -36,7 +38,7 @@ export async function createWaxSessionKit(
         import("@wharfkit/wallet-plugin-anchor"),
         import("@wharfkit/web-renderer"),
       ]);
-    const walletPlugins: unknown[] = [new WalletPluginAnchor()];
+    const walletPlugins: WalletPlugin[] = [new WalletPluginAnchor()];
     const wallets = ["anchor"];
     try {
       const { WalletPluginCloudWallet } = await import(
